@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crumble & Co. | Artisan Bakery</title>
+    <meta name="description" content="Baked with Love, Delivered with Joy. Artisan cookies and cakes in Mumbai, India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Crumble & Co.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#bestsellers">Bestsellers</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Order</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#cart" class="cart-icon" aria-label="Shopping Cart">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Crumble & Co.</h1>
+            <p class="tagline fade-in-up delay-1">Baked with Love, Delivered with Joy</p>
+            <a href="#menu" class="btn btn-primary fade-in-up delay-2">Order Today</a>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image scroll-reveal">
+                    <img src="assets/interior.png" alt="Crumble & Co. Bakery Interior">
+                </div>
+                <div class="about-text scroll-reveal right">
+                    <h2>Our Story</h2>
+                    <p>Welcome to Crumble & Co., your cozy neighborhood bakery in the heart of Mumbai. Inspired by the charm of Parisian patisseries and the warmth of a home kitchen, we believe that every sweet craving deserves to be celebrated.</p>
+                    <p>We specialize in artisan cookies and beautifully crafted cakes, baking each treat from scratch daily. Using only the finest ingredients, our mission is simple: to create little moments of indulgence that make you feel right at home.</p>
+                    <a href="#contact" class="btn btn-secondary">Visit Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers section-padding bg-light" id="bestsellers">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Our Bestsellers</h2>
+                <p>The treats everyone is talking about</p>
+            </div>
+            <div class="bestseller-grid">
+                <!-- Bestseller 1 -->
+                <div class="product-card scroll-reveal delay-1">
+                    <div class="product-img">
+                        <img src="assets/cookie.png" alt="Salted Caramel Cookie">
+                        <div class="product-overlay">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Salted Caramel Cookie</h3>
+                        <p class="desc">Gooey chocolate chips with a molten salted caramel center.</p>
+                        <p class="price">₹120</p>
+                    </div>
+                </div>
+                <!-- Bestseller 2 -->
+                <div class="product-card scroll-reveal delay-2">
+                    <div class="product-img">
+                        <img src="assets/cake.png" alt="Rose Pistachio Cake">
+                        <div class="product-overlay">
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rose Pistachio Cake</h3>
+                        <p class="desc">Delicate pistachio sponge layered with subtle rosewater icing.</p>
+                        <p class="price">₹1500</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="menu section-padding" id="menu">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Artisan Menu</h2>
+                <p>Freshly baked everyday</p>
+            </div>
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Salted Caramel Cookie</h4>
+                        <p>Our signature gooey cookie.</p>
+                    </div>
+                    <div class="menu-item-price">₹120</div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Classic Chocolate Chip</h4>
+                        <p>A timeless favorite with dark Belgian chocolate.</p>
+                    </div>
+                    <div class="menu-item-price">₹100</div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Double Chocolate Chunk</h4>
+                        <p>Rich, fudgy, and intensely chocolatey.</p>
+                    </div>
+                    <div class="menu-item-price">₹110</div>
+                </div>
+                <!-- Menu Item 4 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Rose Pistachio Cake</h4>
+                        <p>Elegant and subtly sweet whole cake.</p>
+                    </div>
+                    <div class="menu-item-price">₹1500</div>
+                </div>
+                <!-- Menu Item 5 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Lemon Lavender Loaf</h4>
+                        <p>Zesty and fragrant, perfect with tea.</p>
+                    </div>
+                    <div class="menu-item-price">₹850</div>
+                </div>
+                <!-- Menu Item 6 -->
+                <div class="menu-item scroll-reveal">
+                    <div class="menu-item-details">
+                        <h4>Hazelnut Praline Tart</h4>
+                        <p>Crisp shell with smooth hazelnut filling.</p>
+                    </div>
+                    <div class="menu-item-price">₹250</div>
+                </div>
+            </div>
+            <div class="menu-cta text-center scroll-reveal">
+                <a href="#contact" class="btn btn-primary">Custom Orders</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding bg-accent text-white" id="testimonials">
+        <div class="container">
+            <div class="section-header scroll-reveal text-white">
+                <h2 style="color: white;">Sweet Words</h2>
+            </div>
+            <div class="testimonial-carousel scroll-reveal delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review">"The Salted Caramel Cookies are out of this world! They melt in your mouth. Best bakery in Mumbai hands down."</p>
+                    <p class="author">— Priya S.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review">"Ordered the Rose Pistachio Cake for my anniversary. It was stunning to look at and even better to eat!"</p>
+                    <p class="author">— Rahul D.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review">"Such a beautiful, cozy place. The aroma alone makes you want to buy everything. Highly recommend the chocolate chunk!"</p>
+                    <p class="author">— Ananya K.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order & Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info scroll-reveal">
+                    <h2>Visit Us</h2>
+                    <p>Come say hi and grab a fresh bake! We'd love to have you over.</p>
+                    
+                    <div class="info-block">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Patisserie Lane, Bandra West<br>Mumbai, Maharashtra 400050</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <i class="fa-regular fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Tuesday - Sunday: 9:00 AM - 8:00 PM<br>Monday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 98765 43210<br>hello@crumbleandco.in</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form scroll-reveal right delay-1">
+                    <h2>Place an Order or Inquiry</h2>
+                    <form id="orderForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="inquiryType" required>
+                                <option value="" disabled selected>Subject</option>
+                                <option value="order">Place an Order</option>
+                                <option value="custom">Custom Cake Inquiry</option>
+                                <option value="general">General Question</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tell us what you'd like..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Crumble & Co.</h3>
+                    <p>Baked with Love, Delivered with Joy. Experience the true taste of artisan baking.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Sweet</h4>
+                    <p>Subscribe to our newsletter for the latest updates and special offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Crumble & Co. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
